@@ -1,0 +1,32 @@
+{
+  "name": "virtual-galaxy",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env server.mjs & vite",
+    "server": "node --env-file-if-exists=.env server.mjs",
+    "build": "vite build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/neahtSan/virtual-galaxy.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/neahtSan/virtual-galaxy/issues"
+  },
+  "homepage": "https://github.com/neahtSan/virtual-galaxy#readme",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.17.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.1"
+  }
+}
